@@ -2,42 +2,42 @@ const products = [
     {
         name: "iPhone 17 Pro Max",
         price: 1399,
-        image: "images/iphone-17-pro-max.webp"
+        image: "iphone-17-pro-max.webp"
     },
     {
         name: "iPhone 17",
         price: 999,
-        image: "images/iphone-17.webp"
+        image: "iphone-17.webp"
     },
     {
         name: "MacBook Air M4",
         price: 1199,
-        image: "images/macbook-air-m4.webp"
+        image: "macbook-air-m4.webp"
     },
     {
         name: "MacBook Pro M4",
         price: 1999,
-        image: "images/macbook-pro-m4.webp"
+        image: "macbook-pro-m4.webp"
     },
     {
         name: "iPad Air",
         price: 599,
-        image: "images/ipad-air.webp"
+        image: "ipad-air.webp"
     },
     {
         name: "AirPods Pro 3",
         price: 249,
-        image: "images/airpods.pro-3.webp"
+        image: "airpods.pro-3.webp"
     },
     {
         name: "Apple Watch Ultra 3",
         price: 799,
-        image: "images/apple-watch-ultra-3.webp"
+        image: "apple-watch-ultra-3.webp"
     },
     {
         name: "HomePod",
         price: 299,
-        image: "images/homepod.webp"
+        image: "homepod.webp"
 
     }
 ];
