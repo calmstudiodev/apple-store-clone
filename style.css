@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #ffffff;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #6e6e73;
+}
+
+main {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+.products-section {
+    flex: 3;
+}
+
+.cart-section {
+    flex: 1;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.cart-list {
+    margin: 20px 0;
+}
+
+#totalPrice {
+    margin-top: 20px;
+    font-size: 22px;
+}
+.product-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    opacity: 0.8;
+    
+}
+.product-card:hover {
+    transform: translateY(-8px);
+    transition: 0.3;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+
+
+.cart-list div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.cart-list button {
+    border: none;
+    background: #000;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #0071e3;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
