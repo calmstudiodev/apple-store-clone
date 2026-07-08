@@ -25,3 +25,15 @@ https://calmstudiodev.github.io/apple-store-clone/
 ##Preview
 
 Apple-inspired shoooing experience with clean product cards and a responsive layout.
+
+
+## Screenshots
+
+### Home Screen
+![Home](home.png)
+
+### Example 1
+![Example 1](example1.png)
+
+### Example 2
+![Example 2](example2.png)
